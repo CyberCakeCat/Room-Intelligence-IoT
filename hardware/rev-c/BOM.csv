@@ -1,0 +1,12 @@
+Ref,Part,Qty per device,Where it goes,Example shop,Price checked 28 Nov 2026 (GBP inc. VAT),Note
+PCB,Room Intelligence rev C board (34 x 47 mm, 2 layers, 1.6 mm, black mask, HASL),1,,PCBWay / JLCPCB,$2 for 5 boards (JLCPCB),order from gerbers/RoomIntelligence_revC_gerbers.zip
+U1,Seeed XIAO ESP32-C3 with headers,1,under the board on its own headers,The Pi Hut,5.10,
+M1,SCD41 module (CO2 + temperature + humidity; I2C 0x62),1,stands in the 9 x 7 hole grid; 4 short wires to 3V3 GND SDA SCL,eBay,about 18-20,ESTIMATE; any pin order works
+M2,BH1750 GY-302 light module (I2C 0x23),1,on a 5-pin header over the XIAO,38-3d.co.uk,3.31,
+M3,INMP441 I2S microphone module,1,6 wires to the MIC pads; lies on the floor of the case,OnBuy,about 2.20 (5 for 11.10),ESTIMATE
+S1,Reed switch + magnet (window contact),1,2 wires to WIN and GND,The Pi Hut,3.40,
+D1,LED 5 mm,1,top side under the status dot,any kit,,
+R1,Resistor 220 ohm,1,LED current limit,any kit,,
+-,Screws M2 x 20 countersunk,2,through base posts and board into the lid posts,Rapid,6.50 for 100,
+-,Case: shell + base (STL in case/),1 set,,JLC3DP 9600 resin or your own printer,about 3.20,ESTIMATE
+-,10k resistors,0 or 2,only if none of the modules has I2C pull-ups (3V3 to SDA and SCL),any kit,,
